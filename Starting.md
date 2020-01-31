@@ -1,0 +1,2 @@
+Start the bot by executing PaperMalKing.exe and if everything went right - it will appear online in Discord. Then add every user that want that his updates on MAL will be tracked should send message like this  
+`<prefix> mal add <malusername>` where `<prefix>` is one of the bot prefixes and `<malusername>` is user's username on MAL. After this every 10 minutes bot will send, if there are any, updates for every MAL account being tracked.
