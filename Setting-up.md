@@ -17,7 +17,6 @@ After this go to Oauth2 tab check `bot`, copy the link below it and open this li
 Open `config.example.json` and follow next steps:
 * Place your Discord bot token next to `"Token"`;
 * Place your bot name next to `"LogName"`;
-* Copy channel id from channel where bot will post users updates from MAL, if you can't - enable Developers mode in your Discord app and try again. After copying place id next to `"ChannelId"`;
 * If you want other than watching activity type in bot status - place, 0 for "playing" or 3 for "listening" activity type, next to `"ActivityType"`;
 * Place text that will be displayed in bot's activity next to `"PresenceText"`;
 * Place desired prefixes for bot's commands next to `"Prefixes"`;
