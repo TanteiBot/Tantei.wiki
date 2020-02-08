@@ -7,4 +7,6 @@ If you are adding yourself for this instance of bot for first time - send `<pref
 If you already added yourself for this instance of bot in other guild - send `<prefix> mal addh`, and all updates on your MyAnimeList will be sent in this guild as well.
 If you updated your username on MAL - send `<prefix> mal upd <your new MAL username>`.  
 If you don't want to see your MAL updates in specific guild - send `<prefix> mal rmh`.  
-If you want to delete your MAL account from being tracked in every guild - send `<prefix> mal rme`.
+If you want to delete your MAL account from being tracked in every guild - send `<prefix> mal rme`.  
+*** 
+Also you can send just `<prefix> help` and bot will display all available commands. Specify one and you will be able to see it's description.
