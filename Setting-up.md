@@ -20,6 +20,9 @@ Open `config.example.json` and follow next steps:
 * If you want other than watching activity type in bot status - place, 0 for "playing" or 3 for "listening" activity type, next to `"ActivityType"`;
 * Place text that will be displayed in bot's activity next to `"PresenceText"`;
 * Place desired prefixes for bot's commands next to `"Prefixes"`;
-* Place path to your database file(either absolute or relational) next to `"ConnectionString"` so it will look like `Data Source=path-to-db.db`.
-Save `config.example.json` and rename it to `config.json`.  
-And you are ready to go.
+* Place path to your database file(either absolute or relational) next to `"ConnectionString"` so it will look like `Data Source=path-to-db.db`;
+* Save `config.example.json` and rename it to `config.json`.   
+
+And you are ready to go.  
+### Step 4: Start the bot
+Start the bot by executing `PaperMalKing.exe` or calling `dotnet PaperMalKing.dll` in your console. If everything went fine - bot should work, and you can proceed to the next step - configuring bot in your guild.
